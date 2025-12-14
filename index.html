@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星座查询</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>星座查询</h1>
+        <div class="input-group">
+            <label for="month">月份:</label>
+            <input type="number" id="month" min="1" max="12" placeholder="输入月份 (1-12)">
+        </div>
+        <div class="input-group">
+            <label for="day">日期:</label>
+            <input type="number" id="day" min="1" max="31" placeholder="输入日期 (1-31)">
+        </div>
+        <button id="get-constellation">查询星座</button>
+        <div id="result">
+            <p>你的星座是: <span id="constellation-name"></span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Tetris</h1>
+    <div id="game-container">
+        <canvas id="tetris-board" width="240" height="480"></canvas>
+        <div id="game-info">
+            <h2>Score: <span id="score">0</span></h2>
+            <h2>Lines: <span id="lines">0</span></h2>
+            <h2>Level: <span id="level">1</span></h2>
+            <div id="next-piece-container">
+                <h3>Next</h3>
+                <canvas id="next-piece" width="80" height="80"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
